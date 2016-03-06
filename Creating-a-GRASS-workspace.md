@@ -79,8 +79,8 @@ You will be greeted with the lovely GRASS interface.  Follow the instructions, m
         zone: 10
           north:       4403020.5
           south:       4390979.5
-          east:        453020.5
           west:        441979.5
+          east:        453020.5
           e-w res:     1
           n-s res:     1
         total rows: 12041
