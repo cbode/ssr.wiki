@@ -51,13 +51,13 @@ This section controls which parts of the model are run.  Generally it is wise to
         mapset = 'PERMANENT'                    # MAPSET: subset of a location. PERMANENT is the default.
 
 ###### Other General Parameters  
-        C = 1                                   # cell size in meters  
-        demsource = 'dem'                       # name of bare-earth raster to use for model run  
-        cansource = 'can'                       # name of canopy elevation raster to use for model run  
+        C = 2                                   # cell size in meters  
+        demsource = 'angelo1m2014dem'           # name of bare-earth raster to use for model run  
+        cansource = 'angelo1m2014can'           # name of canopy elevation raster to use for model run  
         
 ###### 
 #### 3. Import geoTIFF Bare-earth Raster  
         
-         r.in.gdal input=/data/gis/angelo1m2014dem.tif output=dem  
+         r.in.gdal input=/data/gis/angelo1m2014dem.tif output=angelo1m2014dem
          
 #### 4. 
