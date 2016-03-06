@@ -31,7 +31,8 @@ Operating System: Linux (tested on Centos 5 & 7)
 This documentation will not cover the installation of [GRASS GIS](https://grass.osgeo.org/) or [python modules](https://www.python.org/).  Please see the linked sites for details.  The documentation will assume the Linux operating system and will be done entirely from the command line, even though GRASS has a graphical user interface.  
 
 #### 1. Create a GRASS GIS Workspace  
-Detailed walkthrough can be found on [this page](https://github.com/cbode/ssr/wiki/Creating-a-GRASS-workspace).
+Detailed walkthrough can be found on [this page](https://github.com/cbode/ssr/wiki/Creating-a-GRASS-workspace).  Note: when creating your workspace, it is wise to make it the cell resolution of your desired output, not the resolution of the source dataset.  While the SSR code will try to set cell size at all times, the default value sometimes overrides the manual setting.  This is a known issue.
+
 #### 2. Customize Parameter file
 SSR model runs mostly from outside GRASS.  To do so, the parameter file must have the correct pathnames to libraries and the workspace.  
 ###### Run Parts  
